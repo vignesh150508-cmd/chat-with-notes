@@ -1,0 +1,3 @@
+numpy
+pypdfium2
+streamlit
